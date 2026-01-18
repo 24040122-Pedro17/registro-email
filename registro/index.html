@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+<div class="form-container">
+    <h2>Registro</h2>
+
+    <form action="enviar.php" method="POST" onsubmit="return validarFormulario();">
+        
+        <label>Nombre</label>
+        <input type="text" name="nombre" id="nombre" placeholder="Tu nombre">
+
+        <label>Teléfono / WhatsApp</label>
+        <input type="text" name="whatsapp" id="whatsapp" placeholder="Ej. 8441234567">
+
+        <label>Correo electrónico</label>
+        <input type="email" name="email" id="email" placeholder="correo@ejemplo.com">
+
+        <button type="submit">Registrarme</button>
+    </form>
+</div>
+
+<script src="validacion.js"></script>
+</body>
+</html>
